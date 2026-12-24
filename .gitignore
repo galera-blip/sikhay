@@ -1,0 +1,12 @@
+# This repo is for app downloads only.
+# Never commit source code, signing keys or app files here.
+# The APK is attached to a Release, not committed.
+*.apk
+*.aab
+*.zip
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
